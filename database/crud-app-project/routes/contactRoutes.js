@@ -1,0 +1,10 @@
+const express = require("express");
+const router = express.Router();
+const contactController = require("../controllers/contactController");
+
+router.post("/", contactController.createContact);
+router.get("/", contactController.getAllContacts);
+router.get("/:id", contactController.getContact);
+router.put('/:id', contactController.searchContact);
+router.delete('/:id', contactController.deleteContact);
+module.exports = router;
